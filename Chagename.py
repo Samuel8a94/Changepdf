@@ -13,6 +13,8 @@ class RenombradorFacturas:
             r'No\.?\s*Factura\s*:?\s*([A-Z0-9\-]+)',
             r'No\.?\s*Folio\s*:?\s*([A-Z0-9\-]+)',
             r'Invoice\s*No\.?\s*:?\s*([A-Z0-9\-]+)',
+            r'Folio\s*([A-Z0-9\-]+)',
+            r'FOLIO\s*([A-Z0-9\-]+)',
             r'FACTURA\s*([A-Z0-9\-]+)',
             r'F-\s*([0-9\-]+)',
             r'Factura\s*Electrónica\s*N°?\s*:?\s*([A-Z0-9\-]+)',
